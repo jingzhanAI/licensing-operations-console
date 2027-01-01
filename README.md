@@ -21,11 +21,25 @@ commercial licensing product.
 
 ## Demo
 
+[![Play the demo video](docs/demo/video-poster.jpg)](docs/demo/licensing-console-demo.mp4)
+
+**[Watch the demo video (.mp4)](docs/demo/licensing-console-demo.mp4)**, 100 seconds, captions, no sound.
+Three people sign in with their own accounts and take one application from intake to an issued
+license.
+
 Screens are shown as the `supervisor` login unless noted. All data is fictional.
 
 ### Sign in
 
-Access follows the staff member's role.
+Each person has their own account, and access follows their role:
+
+| Username | Role | Can do |
+| --- | --- | --- |
+| `intake` | Intake clerk | Submit applications and renewals, record the fee, withdraw |
+| `reviewer` | Reviewer | Record education hours and the background check, request information, recommend |
+| `supervisor` | Supervisor | Approve, deny or return, run the renewal batch, read the audit log. Can also cover the other two roles |
+
+These demo accounts share the random `DEMO_PASSWORD` created when you first run the app.
 
 ![Sign-in page](docs/screenshots/sign-in.png)
 
