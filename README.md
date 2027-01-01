@@ -5,8 +5,6 @@ applicant notifications, and an audit log the database will not let anyone rewri
 
 React + TypeScript, FastAPI, PostgreSQL, and JavaScript event scripts, packaged with Docker Compose.
 
-![Supervisor overview](docs/screenshots/overview.png)
-
 Every person, license type, fee and rule here is fictional. This is an independent portfolio
 project. It is not affiliated with any agency, and it is not built on Accela or any other
 commercial licensing product.
@@ -21,9 +19,52 @@ commercial licensing product.
 | Renew | Nightly batch | Expires lapsed licenses and queues reminders at 90, 60 and 30 days |
 | Account for it | Supervisor | Reads who changed what, when, from which value to which |
 
-When something is not allowed, the screen says why, before anyone clicks:
+## Demo
 
-![A review that cannot be recommended yet](docs/screenshots/review-blocked.png)
+Screens are shown as the `supervisor` login unless noted. All data is fictional.
+
+### Sign in
+
+Access follows the staff member's role.
+
+![Sign-in page](docs/screenshots/sign-in.png)
+
+### Overview
+
+Open applications at each stage with their average and longest wait, the decisions waiting for
+this person, and licenses about to expire.
+
+![Overview with pipeline counts, pending decisions and expiring licenses](docs/screenshots/overview.png)
+
+### Applications
+
+Search by name or number, filter by status, and open a record to work on it.
+
+![Applications list with search and status filter](docs/screenshots/applications.png)
+
+### Add a new application
+
+Choosing a license type shows its fee, required education hours and term.
+
+![New application form filled in for a sales agent license](docs/screenshots/new-application.png)
+
+### Review
+
+When something is not allowed yet, the screen says why before anyone clicks. Shown as `reviewer`.
+
+![A review that cannot be recommended yet, with the reasons listed](docs/screenshots/review-blocked.png)
+
+### Licenses
+
+Find licenses close to expiry, start a renewal, or run the renewal batch.
+
+![Licenses expiring within 90 days with renewal buttons](docs/screenshots/licenses.png)
+
+### Notifications
+
+Messages the system wrote for applicants and license holders, queued for delivery.
+
+![Notifications list with one renewal reminder open](docs/screenshots/notifications.png)
 
 ## Run it
 
